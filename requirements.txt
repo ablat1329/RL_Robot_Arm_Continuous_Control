@@ -1,0 +1,19 @@
+# Exact versions from the environment that produced the working SAC_13 run (Python 3.12, CPU torch).
+# Install:
+#   python -m venv .venv
+#   .venv\Scripts\activate        (Windows)
+#   source .venv/bin/activate     (Linux / WSL)
+#   pip install -r requirements.txt
+#
+# CPU-only PyTorch wheel (the "+cpu" build is hosted on the PyTorch index, not default PyPI):
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.5.1+cpu
+stable-baselines3==2.3.2
+panda-gym==3.0.7
+gymnasium==0.29.1
+numpy==2.2.6
+pybullet==3.2.7
+scipy==1.14.1
+imageio==2.35.1
+tensorboard==2.18.0

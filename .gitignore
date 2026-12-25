@@ -1,0 +1,33 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+RL_venv*/
+.pyenv/
+
+# Training outputs (large binaries - not tracked)
+models/
+models_*/
+models_smoke/
+renders/
+renders_smoke/
+debug_renders/
+best_model_videos/
+eval_animations/
+logs/
+*.zip
+*.pkl
+*.pth
+*.pt
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
